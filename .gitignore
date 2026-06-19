@@ -1,0 +1,13 @@
+.venv/
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+*.db
+freelance_invoice.db
+
+.env
+.DS_Store
+.vscode/
+.idea/
