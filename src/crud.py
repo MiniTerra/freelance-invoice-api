@@ -492,7 +492,7 @@ def get_invoice_balance(invoice_id: int):
         if remaining_balance <= 0:
             payment_status = "paid"
         elif total_paid > 0:
-            payment_status = "partially paid"
+            payment_status = "partially_paid"
         else:
             payment_status = "unpaid"
 
