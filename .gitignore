@@ -6,6 +6,7 @@
 
 *.db
 freelance_invoice.db
+test_*.db
 
 .env
 .DS_Store
