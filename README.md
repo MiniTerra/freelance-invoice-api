@@ -240,6 +240,15 @@ GET /reports/unpaid-invoices
 }
 ```
 
+## Running Tests
+
+This project includes automated API tests using `pytest` and FastAPI's `TestClient`.
+
+Run tests from the project root:
+
+```bash
+pytest
+
 ## What I Learned
 
 While building this project, I practiced:
